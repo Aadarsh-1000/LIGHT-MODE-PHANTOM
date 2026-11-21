@@ -1,6 +1,7 @@
 :root{
    
-        --level-ground: #c6c6cea1 !important;
+        --level-ground: #fffffffe !important;
+        --level-gr: white;
         --level-surface: #f6f6f6 !important;
         --level-panel: #d4d4df;
         --level-lift: #d0d0e3;
@@ -93,7 +94,7 @@
     }
 .nav-mark{
     font-family: var(--font-serif);
-        color: var(--nav-mark-ink);
+        color: var(--ink);
         font-size: 30px;
         font-style: italic;
         line-height: 1;
@@ -110,5 +111,16 @@ html,body {
         overflow-x: clip
     }
 h1{
-    color: var(--nav-mark-ink)
+    color: var(--ink)
+}
+
+    body,
+.field {
+  background-color: var(--level-ground) !important;
+}
+
+.field,
+.field-ring,
+.vignette {
+  filter: invert(1) hue-rotate(180deg) !important;
 }

@@ -248,7 +248,7 @@
     .vignette {
         width: 100dvw;
         height: 100dvh;
-        z-index: var(--z-vignette);
+        z-index: var(--level-gr);
         pointer-events: none;
         background-image: radial-gradient(circle,#0a0a0c00 45dvh,#0a0a0c1c 70dvh,#0a0a0c5c 95dvh,#0a0a0c9c 120dvh,#0a0a0cb8 145dvh);
         position: fixed;
