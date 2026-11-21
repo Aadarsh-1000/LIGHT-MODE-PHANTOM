@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "PHANTOM Hack Club Light Mode",
+  "version": "1.0.0",
+  "description": "Custom light theme for phantom.hackclub.com.",
+  "content_scripts": [
+    {
+      "matches": ["https://phantom.hackclub.com/*"],
+      "css": ["light.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
