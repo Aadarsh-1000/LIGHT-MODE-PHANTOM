@@ -15,8 +15,8 @@
         --ink-dim: #141414;
         --ink-bright: #161515;
         --on-light: #17161a;
-        --ink-mid-on-panel: #e3d8d8d7;
-        --ink-dim-on-panel: #e3ded8;
+        --ink-mid-on-panel: #000000d7;
+        --ink-dim-on-panel: #000000;
         --tone-good-ink: #161716;
         --tone-good-fill: #16301e;
         --tone-good-line: #3f9d57;
@@ -179,3 +179,10 @@ button:hover{
         gap: 2px;
         display: flex
     }
+.meter-track svg path:nth-child(n+3) {
+  fill: rgba(104, 99, 99, 0.564); 
+}
+
+.meter-track svg path:nth-child(-n+2) {
+  fill: rgba(208, 197, 197, 0.884);
+}
