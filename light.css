@@ -160,3 +160,22 @@ button:hover{
         --edge: var(--panel-line);
         --tile-line: transparent
     }
+  .figures {
+        --ink-mid: var(--ink-mid-on-panel);
+        --ink-dim: var(--ink-dim-on-panel);
+        background-color: var(--level-panel);
+        border: 1px solid var(--line);
+        border-radius: var(--radius-lg);
+        background-image: var(--weave-grid-wide), var(--shade-inset);
+        flex-wrap: wrap;
+        display: flex;
+        overflow: hidden
+    }
+    .figure {
+        max-width: 100%;
+        padding: var(--space-3) var(--space-4);
+        flex-direction: column;
+        flex: 128px;
+        gap: 2px;
+        display: flex
+    }
