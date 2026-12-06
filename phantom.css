@@ -1,4 +1,4 @@
-/* @layer tokens {
+@layer tokens {
     :root {
         --lightningcss-light: ;
         --lightningcss-dark: initial;
@@ -28,6 +28,9 @@
         --tone-open-ink: #f5e9b8;
         --tone-open-fill: #33290f;
         --tone-open-line: #c9a227;
+        --tone-active-ink: #ffd1ec;
+        --tone-active-fill: #3a1430;
+        --tone-active-line: #f05abe;
         --tone-bad-solid: #c2414c;
         --tone-bad-press: #8e2b34;
         --tone-bad-on: #fff1f2;
@@ -107,6 +110,13 @@
         box-sizing: border-box;
         margin: 0;
         padding: 0
+    }
+
+    :where(a) {
+        color: inherit;
+        text-underline-offset: 2px;
+        -webkit-text-decoration: underline dotted;
+        text-decoration: underline dotted
     }
 
     html {
@@ -248,7 +258,7 @@
     .vignette {
         width: 100dvw;
         height: 100dvh;
-        z-index: var(--level-gr);
+        z-index: var(--z-vignette);
         pointer-events: none;
         background-image: radial-gradient(circle,#0a0a0c00 45dvh,#0a0a0c1c 70dvh,#0a0a0c5c 95dvh,#0a0a0c9c 120dvh,#0a0a0cb8 145dvh);
         position: fixed;
@@ -1191,6 +1201,12 @@
         border-color: var(--tone-open-line)
     }
 
+    .badge.is-active {
+        color: var(--tone-active-ink);
+        background-color: var(--tone-active-fill);
+        border-color: var(--tone-active-line)
+    }
+
     .chip {
         justify-content: center;
         align-items: center;
@@ -1323,8 +1339,9 @@
 
     .filter-count a {
         color: var(--ink-mid);
-        text-underline-offset: 3px;
-        text-decoration: underline
+        text-underline-offset: 2px;
+        -webkit-text-decoration: underline dotted;
+        text-decoration: underline dotted
     }
 
     @media (hover: hover) {
@@ -3370,4 +3387,4 @@
     .glide[data-glide]>[aria-current] .glide-label:not(.glide-ink) {
         color: var(--glide-rest,var(--ink-mid))
     }
-} */
+}

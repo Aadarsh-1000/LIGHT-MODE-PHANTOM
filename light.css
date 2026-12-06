@@ -1,5 +1,5 @@
 :root{
-   
+    --on-light: #ffffff !important;
         --level-ground: #fffffffe !important;
         --level-gr: white;
         --level-surface: #f6f6f6 !important;
@@ -15,8 +15,8 @@
         --ink-dim: #141414;
         --ink-bright: #161515;
         --on-light: #17161a;
-        --ink-mid-on-panel: #121111;
-        --ink-dim-on-panel: #1f1e1d;
+        --ink-mid-on-panel: #e3d8d8d7;
+        --ink-dim-on-panel: #e3ded8;
         --tone-good-ink: #161716;
         --tone-good-fill: #16301e;
         --tone-good-line: #3f9d57;
@@ -113,14 +113,50 @@ html,body {
 h1{
     color: var(--ink)
 }
-
+button.control-btn is-small is-quiet:hover{
+    color: rgb(0, 0, 0);
+    background-color: var(--level-ground);
+}
+button.control-btn{
+    color: black;
+    background-color: var(--level-ground);
+}
+button{
+    color: black;
+    background-color: var(--level-ground);
+}
+button:hover{
+    color: rgb(251, 251, 251);
+    background-color: black;
+}
+.glide-pill {
+        background-color: var(--pill-fill,var(--level-ground));
+        background-image: var(--pill-weave,none);
+        pointer-events: none;
+        transition: transform var(--glide), width var(--glide), height var(--glide), background-color var(--dur-quick) ease;
+        position: absolute;
+        top: 0;
+        left: 0
+    }
     body,
 .field {
   background-color: var(--level-ground) !important;
 }
-
+/* i used ai for this bit */
 .field,
 .field-ring,
 .vignette {
   filter: invert(1) hue-rotate(180deg) !important;
 }
+/* thats it  */
+
+.invite:hover{
+    color: black;
+}
+ .panel,.modal,.empty {
+        --ink-mid: var(--ink-mid-on-panel);
+        --ink-dim: var(--ink-dim-on-panel);
+        --tone-bad-text: var(--tone-bad-ink);
+        --edge: var(--panel-line);
+        --tile-line: transparent
+    }
