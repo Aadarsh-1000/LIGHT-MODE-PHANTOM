@@ -19,9 +19,11 @@
 
 # INSTALLATION AND USAGE
 
-Download the .zip file and extract
-open extension page and turn on developer mode
-click load unpacked and turn on the extension
+>Download the .zip file and extract
+
+>open extension page and turn on developer mode
+
+>click load unpacked and turn on the extension
 
 
 
